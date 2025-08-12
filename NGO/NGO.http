@@ -1,0 +1,6 @@
+@NGO_HostAddress = http://localhost:5125
+
+GET {{NGO_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
